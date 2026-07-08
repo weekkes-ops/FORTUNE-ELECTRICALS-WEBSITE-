@@ -1,0 +1,6 @@
+{
+  "name": "Fortune Electricals",
+  "description": "Professional electrical contracting services for residential, commercial, and industrial projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
